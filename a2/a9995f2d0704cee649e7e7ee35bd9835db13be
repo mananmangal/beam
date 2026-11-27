@@ -1,0 +1,574 @@
+scripts/ci/pr-bot/shared/commentStrings.ts
+  s_23ed52b1f1743c::t_e2047dd720546a 94,98
+sdks/java/core/src/main/java/org/apache/beam/sdk/util/BundleLifter.java
+  s_23ed52b1f1743c::t_e2047dd720546a 20,24-28,30-32,34,39-41,48-49,54-76,93-96,98-102,105-106,113-115,118-121,123,125-135,140-144,148-149,151-157,162-165,169-237,242-348,350-358,360-364,366-368,370-383,388-394,400-404,414-420,425-426,428,431,433-434,437,441,443-502,509-525
+sdks/python/apache_beam/ml/inference/xgboost_inference_it_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 80
+sdks/python/apache_beam/yaml/yaml_join.py
+  s_23ed52b1f1743c::t_e2047dd720546a 163-164
+sdks/python/apache_beam/transforms/external_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 409-428
+.github/workflows/codeql.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 40-41,78-85,98,103-117,179,202,204,217,222
+sdks/python/apache_beam/examples/inference/README.md
+  s_23ed52b1f1743c::t_e2047dd720546a 785,810,816
+sdks/python/apache_beam/ml/inference/pytorch_inference_it_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 20-21,72-89,150,196-205
+sdks/python/apache_beam/io/filebasedsink.py
+  s_23ed52b1f1743c::t_e2047dd720546a 22,49-69,270,277-283,285,291,307,322,339-340,374-376,409,492
+runners/google-cloud-dataflow-java/worker/src/main/java/org/apache/beam/runners/dataflow/worker/MultiKeyBundleOptions.java
+  s_23ed52b1f1743c::t_e2047dd720546a 22,39-40
+sdks/java/io/iceberg/src/test/java/org/apache/beam/sdk/io/iceberg/BeamRowWrapperTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 40,67,88-89,113-114,121,192-194
+  s_23ed52b1f1743c::t_5f258e77c0b31c 195-196
+sdks/python/apache_beam/io/filebasedsink_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 144-208
+runners/google-cloud-dataflow-java/worker/src/main/java/org/apache/beam/runners/dataflow/worker/StreamingModeExecutionContext.java
+  s_23ed52b1f1743c::t_e2047dd720546a 206,345-354,729,872
+sdks/python/apache_beam/transforms/util.py
+  s_23ed52b1f1743c::t_e2047dd720546a 936-941,1096-1100,2263-2269
+sdks/python/apache_beam/ml/inference/agent_development_kit.py
+  s_23ed52b1f1743c::t_e2047dd720546a 68,283-297
+sdks/python/apache_beam/ml/inference/vllm_inference.py
+  s_23ed52b1f1743c::t_e2047dd720546a 41-43,46,66-70,160-162,175-178,200-206,347-360,409,413-415,455-456,467-478,486-490,499,506-508,573,577-579,622-623,634-646,654-658,669,686-688
+sdks/java/extensions/protobuf/build.gradle
+  s_23ed52b1f1743c::t_e2047dd720546a 43-44
+runners/google-cloud-dataflow-java/worker/src/test/java/org/apache/beam/runners/dataflow/worker/util/common/worker/MapTaskExecutorTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 35,66-67,72,587-621
+  s_23ed52b1f1743c::t_187bf5bc9eb70c 622
+sdks/python/apache_beam/examples/inference/xgboost_iris_classification.py
+  s_23ed52b1f1743c::t_e2047dd720546a 27,60
+sdks/python/apache_beam/ml/inference/huggingface_inference_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 317-363
+sdks/python/apache_beam/runners/portability/portable_runner_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 212-218
+sdks/java/extensions/sql/jdbc/src/main/java/org/apache/beam/sdk/extensions/sql/jdbc/LiveResultView.java
+  s_23ed52b1f1743c::t_e2047dd720546a 111-114
+sdks/python/apache_beam/ml/inference/huggingface_tests_requirements.txt
+  s_23ed52b1f1743c::t_e2047dd720546a 18-20,22-23
+sdks/python/apache_beam/testing/test_utils_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 27,166-214
+  s_23ed52b1f1743c::t_8d931ad3b1a746 215
+sdks/python/apache_beam/examples/ml-orchestration/kfp/components/preprocessing/requirements.txt
+  s_23ed52b1f1743c::t_e2047dd720546a 16,18-20
+sdks/python/apache_beam/examples/inference/pytorch_image_classification_with_side_inputs.py
+  s_23ed52b1f1743c::t_e2047dd720546a 51-55,60-63
+sdks/java/io/iceberg/src/main/java/org/apache/beam/sdk/io/iceberg/SchemaDelta.java
+  s_23ed52b1f1743c::t_e2047dd720546a 33,61-63,118-127
+  s_23ed52b1f1743c::t_0d04310b0dbf16 128
+sdks/java/io/google-cloud-platform/src/main/java/org/apache/beam/sdk/io/gcp/spanner/MutationKeyEncoder.java
+  s_23ed52b1f1743c::t_e2047dd720546a 35,144-146,180-181
+sdks/java/container/license_scripts/dep_urls_java.yaml
+  s_23ed52b1f1743c::t_e2047dd720546a 49,69-70,73-74
+runners/flink/1.20/src/main/java/org/apache/beam/runners/flink/translation/wrappers/streaming/DoFnOperator.java
+  s_23ed52b1f1743c::t_e2047dd720546a 600-604
+sdks/python/pyproject.toml
+  s_23ed52b1f1743c::t_e2047dd720546a 85,122
+runners/google-cloud-dataflow-java/worker/src/test/java/org/apache/beam/runners/dataflow/worker/StreamingDataflowWorkerTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 3544-3655
+sdks/python/apache_beam/utils/windowed_value.pxd
+  s_23ed52b1f1743c::t_e2047dd720546a 23-24
+sdks/python/apache_beam/testing/benchmarks/tpcds/tpcds_queries.py
+  s_23ed52b1f1743c::t_e2047dd720546a 33,40,55,107,123,125,145,189,191
+sdks/python/apache_beam/yaml/yaml_provider_unit_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 81-88
+sdks/python/apache_beam/testing/benchmarks/tpcds/tpcds_schemas.py
+  s_23ed52b1f1743c::t_e2047dd720546a 37-38,51,70,92
+scripts/ci/pr-bot/package.json
+  s_23ed52b1f1743c::t_e2047dd720546a 18-19,28-33
+sdks/python/apache_beam/runners/portability/expansion_service.py
+  s_23ed52b1f1743c::t_e2047dd720546a 23,47-53,57,60-67,86
+sdks/python/apache_beam/transforms/util_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 2728-2781
+.github/workflows/tour_of_beam_backend.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 38-40
+sdks/python/apache_beam/ml/inference/agent_development_kit_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 25,62,256-301,320,341,370
+.github/zizmor.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 6-9
+sdks/java/io/iceberg/src/main/java/org/apache/beam/sdk/io/iceberg/cdc/sink/TableSetup.java
+  s_23ed52b1f1743c::t_e2047dd720546a 42,294-295,360-362,400-419
+  s_23ed52b1f1743c::t_2e00832b15de1d 420-421
+sdks/java/extensions/sql/src/main/java/org/apache/beam/sdk/extensions/sql/impl/rel/BeamEnumerableConverter.java
+  s_23ed52b1f1743c::t_e2047dd720546a 51,202,315,325-330,369-370,379-399,426-428,435-438,440-444,453,470
+sdks/python/apache_beam/ml/inference/xgboost_inference.py
+  s_23ed52b1f1743c::t_e2047dd720546a 44,159-161
+runners/flink/src/main/java/org/apache/beam/runners/flink/translation/wrappers/streaming/stableinput/BufferedElements.java
+  s_23ed52b1f1743c::t_e2047dd720546a 105-110
+sdks/typescript/test/io_test.ts
+  s_23ed52b1f1743c::t_e2047dd720546a 26,177,239,244,283,285,287,289
+sdks/python/apache_beam/ml/inference/onnx_inference_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 46,174-180,258,302,329-350,553-580
+  s_23ed52b1f1743c::t_9e3b3ef12e4f38 581
+sdks/python/apache_beam/transforms/enrichment_handlers/feast_feature_store_it_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 32,43-58
+  s_23ed52b1f1743c::t_b9b57f8b8189f7 59-60
+sdks/python/apache_beam/transforms/core_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 800-829
+sdks/python/container/ml/py313/base_image_requirements.txt
+  s_23ed52b1f1743c::t_e2047dd720546a 28,40,42,44-45,48,50,60,70,88,90,100-101,109,112-113,155,157,163,174-175,179,191,195,207,211,223-224,226-228
+sdks/python/apache_beam/ml/inference/xgboost_inference_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 137-156
+sdks/java/io/google-cloud-platform/src/test/java/org/apache/beam/sdk/io/gcp/spanner/changestreams/it/IntegrationTestEnv.java
+  s_23ed52b1f1743c::t_e2047dd720546a 52,243-270
+  s_23ed52b1f1743c::t_838ed3a10118a7 271-272
+sdks/java/io/iceberg/src/test/java/org/apache/beam/sdk/io/iceberg/cdc/sink/DeltaLakeToIcebergCdcIT.java
+  s_23ed52b1f1743c::t_e2047dd720546a 37,145-148
+.test-infra/metrics/src/test/groovy/ProberTests.groovy
+  s_23ed52b1f1743c::t_e2047dd720546a 68-69,116,125,128-142
+sdks/typescript/src/apache_beam/runners/direct_runner.ts
+  s_23ed52b1f1743c::t_e2047dd720546a 19,107
+sdks/java/core/src/main/java/org/apache/beam/sdk/transforms/LogElements.java
+  s_23ed52b1f1743c::t_e2047dd720546a 35-36,48-50,83-91,95-100,136-139,170,172-176,220,241
+sdks/python/apache_beam/io/gcp/bigtableio_it_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 130-134,137,298-301,331,337,370-373,398-402
+sdks/python/apache_beam/ml/rag/ingestion/spanner.py
+  s_23ed52b1f1743c::t_e2047dd720546a 109,114-117,161,239,303,371
+sdks/python/apache_beam/ml/inference/huggingface_inference_it_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 39-48,61,81,90,111
+sdks/python/apache_beam/ml/inference/base.py
+  s_23ed52b1f1743c::t_e2047dd720546a 679-682,708-726,733-749,768,790-816,2060-2063,2127-2128,2248-2249,2255-2258,2328-2329,2408-2409
+runners/google-cloud-dataflow-java/src/main/java/org/apache/beam/runners/dataflow/DataflowPipelineTranslator.java
+  s_23ed52b1f1743c::t_e2047dd720546a 62,1064-1068
+runners/flink/src/test/java/org/apache/beam/runners/flink/translation/wrappers/streaming/stableinput/BufferingDoFnRunnerTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 25-26,32,34,38-39,41,158-223
+  s_23ed52b1f1743c::t_67ec6fb6c015a8 224-225
+sdks/python/apache_beam/dataframe/io_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 429-451
+sdks/python/container/ml/py311/base_image_requirements.txt
+  s_23ed52b1f1743c::t_e2047dd720546a 28,41,43,45-46,49,51,61,71,90,92,102-103,111,114-115,159,161,167,178-179,183,195,199,211,215,227-228,230-232
+runners/google-cloud-dataflow-java/worker/src/main/java/org/apache/beam/runners/dataflow/worker/windmill/work/processing/ComputationWorkExecutorFactory.java
+  s_23ed52b1f1743c::t_e2047dd720546a 55,57-58,167-168,170-175,218,220-239
+.github/workflows/build_runner_image.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 32-35
+runners/flink/src/main/java/org/apache/beam/runners/flink/translation/wrappers/streaming/stableinput/NonKeyedBufferingElementsHandler.java
+  s_23ed52b1f1743c::t_e2047dd720546a 22,39,41
+runners/google-cloud-dataflow-java/worker/src/test/java/org/apache/beam/runners/dataflow/worker/windmill/client/grpc/GrpcDirectGetWorkStreamTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 27,34-35,37-38,40,49,52,56,60,481-887
+  s_23ed52b1f1743c::t_40125b3ed494c4 888
+sdks/java/io/iceberg/src/main/java/org/apache/beam/sdk/io/iceberg/RecordWriterManager.java
+  s_23ed52b1f1743c::t_e2047dd720546a 81,100,187,193,308-316
+.github/trigger_files/beam_PostCommit_Python_ValidatesRunner_Dataflow.json
+  s_23ed52b1f1743c::t_e2047dd720546a 3
+runners/flink/src/main/java/org/apache/beam/runners/flink/translation/wrappers/streaming/stableinput/BufferingDoFnRunner.java
+  s_23ed52b1f1743c::t_e2047dd720546a 83,98,113,158-164,176,211,319,326-331
+sdks/python/apache_beam/ml/inference/huggingface_inference.py
+  s_23ed52b1f1743c::t_e2047dd720546a 624-629
+sdks/python/apache_beam/ml/rag/chunking/langchain_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 31-36,39,235-254
+  s_23ed52b1f1743c::t_6ea3c819bfac72 255
+sdks/python/apache_beam/testing/benchmarks/tpcds/tpcds_launcher.py
+  s_23ed52b1f1743c::t_e2047dd720546a 61,133,136,313,364,401,413-414
+sdks/python/container/base_image_requirements_manual.txt
+  s_23ed52b1f1743c::t_e2047dd720546a 26
+sdks/go/pkg/beam/core/runtime/xlangx/expansionx/download_test.go
+  s_23ed52b1f1743c::t_e2047dd720546a 262-264,269-270
+sdks/java/io/iceberg/src/test/java/org/apache/beam/sdk/io/iceberg/cdc/sink/TableSetupTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 134-147,335-336,360-374
+runners/google-cloud-dataflow-java/worker/src/main/java/org/apache/beam/runners/dataflow/worker/windmill/client/grpc/GrpcDirectGetWorkStream.java
+  s_23ed52b1f1743c::t_e2047dd720546a 30,177-181,183-186,193-194,196-206,228,237-240,260-263,288-289,301-304,314-328,338-340,369-385,387-388,390-395,398-406,419,429-437
+sdks/python/apache_beam/yaml/yaml_testing.py
+  s_23ed52b1f1743c::t_e2047dd720546a 181,424
+.github/workflows/beam_PreCommit_GHA.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 99
+runners/spark/4/src/test/java/org/apache/beam/runners/spark/structuredstreaming/translation/helpers/EncoderHelpersTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 30,38,64,211-220
+  s_23ed52b1f1743c::t_0b9836f0f62186 221-222
+sdks/python/apache_beam/ml/inference/pytorch_inference.py
+  s_23ed52b1f1743c::t_e2047dd720546a 115-117,122-124
+sdks/python/apache_beam/transforms/core.py
+  s_23ed52b1f1743c::t_e2047dd720546a 23,2700-2708
+sdks/python/container/py312/base_image_requirements.txt
+  s_23ed52b1f1743c::t_e2047dd720546a 37,39,41-42,45,47,63,82,84,93-94,135,137,143,154-155,159,171,175,189
+sdks/python/apache_beam/ml/inference/anthropic_inference_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 24,26,99-105,179-180,187
+sdks/typescript/package.json
+  s_23ed52b1f1743c::t_e2047dd720546a 54,68-75
+sdks/python/apache_beam/transforms/combiners.py
+  s_23ed52b1f1743c::t_e2047dd720546a 35,54,806-864,866-872,874-885,892-897,937-938,943-945,947,954-959,986-990
+.github/workflows/update_python_dependencies.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 28,62-64,71,84,88
+sdks/java/io/google-cloud-platform/src/test/java/org/apache/beam/sdk/io/gcp/spanner/MutationSizeEstimatorTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 36,75-81,93-94,179-186,198,232-236,247
+.github/workflows/deploy_release_candidate_pypi.yaml
+  s_23ed52b1f1743c::t_e2047dd720546a 23-26
+sdks/typescript/test/primitives_test.ts
+  s_23ed52b1f1743c::t_e2047dd720546a 40,180-182,199,214,246-248,254,270,287,329-332,366,421,438-439,449-450,458-475
+  s_23ed52b1f1743c::t_f6fe5f750c10ed 476
+runners/google-cloud-dataflow-java/worker/src/test/java/org/apache/beam/runners/dataflow/worker/IntrinsicMapTaskExecutorFactoryTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 78-79,110,573-713
+sdks/python/apache_beam/io/fileio_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 813-821,843-867
+  s_23ed52b1f1743c::t_ea77e6c6d8fdcd 868
+sdks/python/apache_beam/transforms/enrichment_handlers/feast_tests_requirements.txt
+  s_23ed52b1f1743c::t_e2047dd720546a 18-24
+.github/workflows/python_tests.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 34-36,80,114,152
+runners/google-cloud-dataflow-java/worker/src/test/java/org/apache/beam/runners/dataflow/worker/StreamingModeExecutionContextTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 1032-1092
+  s_23ed52b1f1743c::t_3845ebfcf411d6 1093
+sdks/python/apache_beam/dataframe/io.py
+  s_23ed52b1f1743c::t_e2047dd720546a 490-492,494-496,498,500-501,584-586,588-589
+sdks/python/apache_beam/yaml/standard_io.yaml
+  s_23ed52b1f1743c::t_e2047dd720546a 659-685
+runners/flink/src/main/java/org/apache/beam/runners/flink/translation/wrappers/streaming/ExecutableStageDoFnOperator.java
+  s_23ed52b1f1743c::t_e2047dd720546a 786
+.github/trigger_files/IO_Iceberg_Integration_Tests.json
+  s_23ed52b1f1743c::t_e2047dd720546a 3
+sdks/python/apache_beam/io/localfilesystem.py
+  s_23ed52b1f1743c::t_e2047dd720546a 24,99-115,229-231
+sdks/python/apache_beam/transforms/enrichment_handlers/bigquery_it_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 372-373,459-460,499-500
+sdks/java/io/google-cloud-platform/src/test/java/org/apache/beam/sdk/io/gcp/spanner/changestreams/it/SpannerChangeStreamOrderedWithinKeyGloballyIT.java
+  s_23ed52b1f1743c::t_e2047dd720546a 34,273-276,311-315,325-326,329-334,337,349-350,415,419
+sdks/python/apache_beam/transforms/window.py
+  s_23ed52b1f1743c::t_e2047dd720546a 20-23,26-27,35-36,39,45-46,127,145,148,153,180-183,187-188,324-326
+sdks/go/test/integration/expansions_test.go
+  s_23ed52b1f1743c::t_e2047dd720546a 65,90,152,210,250,260
+sdks/python/apache_beam/io/filesystem.py
+  s_23ed52b1f1743c::t_e2047dd720546a 261-263,336-339,342-350,666,713-715,758-761,764,766-767
+sdks/java/io/google-cloud-platform/src/test/java/org/apache/beam/sdk/io/gcp/spanner/MutationUtilsTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 33,286-315
+  s_23ed52b1f1743c::t_7fcb9f4a77cd16 316-317
+sdks/python/apache_beam/examples/inference/huggingface_language_modeling.py
+  s_23ed52b1f1743c::t_e2047dd720546a 34-37,56
+sdks/java/io/google-cloud-platform/src/main/java/org/apache/beam/sdk/io/gcp/spanner/changestreams/SpannerChangestreamsReadSchemaTransformProvider.java
+  s_23ed52b1f1743c::t_e2047dd720546a 389
+sdks/python/container/py311/base_image_requirements.txt
+  s_23ed52b1f1743c::t_e2047dd720546a 38,40,42-43,46,48,64,83,85,94-95,138,140,146,157-158,162,174,178,192
+sdks/java/io/google-cloud-platform/src/main/java/org/apache/beam/sdk/io/gcp/spanner/StructUtils.java
+  s_23ed52b1f1743c::t_e2047dd720546a 400-401,463-466
+runners/flink/src/test/java/org/apache/beam/runners/flink/translation/wrappers/streaming/DoFnOperatorTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 26,29,103-104,106-107,2332-2763
+sdks/typescript/src/apache_beam/coders/row_coder.ts
+  s_23ed52b1f1743c::t_e2047dd720546a 19,230
+.github/workflows/typescript_tests.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 41-43,68,111,182
+runners/google-cloud-dataflow-java/worker/src/main/java/org/apache/beam/runners/dataflow/worker/util/common/worker/MapTaskExecutor.java
+  s_23ed52b1f1743c::t_e2047dd720546a 148-159
+infra/enforcement/account_keys.py
+  s_23ed52b1f1743c::t_e2047dd720546a 488-489
+sdks/python/apache_beam/ml/inference/vllm_inference_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 17,24-35,40,89,92-95,100-128,132-145,164,173,205-472
+  s_23ed52b1f1743c::t_11f422833c06e4 473
+playground/backend/go.mod
+  s_23ed52b1f1743c::t_e2047dd720546a 50
+sdks/python/apache_beam/cli/main_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 365-374,385,406-407,428,455
+scripts/tools/bomupgrader.py
+  s_23ed52b1f1743c::t_e2047dd720546a 109
+sdks/java/extensions/sql/jdbc/src/test/java/org/apache/beam/sdk/extensions/sql/jdbc/LiveResultViewTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 25-26,150-170
+  s_23ed52b1f1743c::t_bfb0cbff233737 171-172
+sdks/python/apache_beam/runners/dataflow/dataflow_metrics_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 271-326
+runners/google-cloud-dataflow-java/worker/src/test/java/org/apache/beam/runners/dataflow/worker/windmill/state/WindmillStateInternalsTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 3862-3958
+sdks/java/io/iceberg/src/main/java/org/apache/beam/sdk/io/iceberg/SchemaPlan.java
+  s_23ed52b1f1743c::t_e2047dd720546a 291-292,412-415,418-423,427-428
+sdks/python/apache_beam/ml/inference/utils_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 19,30-31,33,36-60,64-93,95-101,103-121,124-126,128-144,146-147,149,151-196
+runners/flink/2.0/src/main/java/org/apache/beam/runners/flink/translation/wrappers/streaming/DoFnOperator.java
+  s_23ed52b1f1743c::t_e2047dd720546a 608-612
+sdks/python/apache_beam/ml/inference/base_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 163-183,413-418,436-450,1232,1247-1248,1253,2213-2331,2391,2403,3546-3568
+  s_23ed52b1f1743c::t_aba4071f9b9359 3569-3570
+sdks/python/apache_beam/runners/worker/operations.py
+  s_23ed52b1f1743c::t_e2047dd720546a 1241-1254
+runners/spark/4/src/main/java/org/apache/beam/runners/spark/structuredstreaming/translation/helpers/EncoderFactory.java
+  s_23ed52b1f1743c::t_e2047dd720546a 73-76,81,83-84,93,117-160,173,177
+sdks/python/apache_beam/io/filesystem_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 31,34,254,261-284,535-608
+  s_23ed52b1f1743c::t_6bdf8e297c7c07 609
+.github/workflows/java_tests.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 39-42,58,64,70,76,100,105
+sdks/python/apache_beam/ml/anomaly/aggregations_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 71-85
+sdks/python/apache_beam/transforms/async_dofn_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 32-33
+sdks/python/apache_beam/yaml/yaml_join_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 26,28,262,368-379
+  s_23ed52b1f1743c::t_df8d85c6952fd4 380
+.github/trigger_files/beam_PostCommit_Java_ValidatesRunner_Spark4.json
+  s_23ed52b1f1743c::t_e2047dd720546a 3
+.github/workflows/reportGenerator.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 24-26
+sdks/python/apache_beam/transforms/combiners_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 63,553-718
+  s_23ed52b1f1743c::t_e01569b98321b5 719
+sdks/python/apache_beam/utils/secret.py
+  s_23ed52b1f1743c::t_e2047dd720546a 428
+runners/google-cloud-dataflow-java/src/main/java/org/apache/beam/runners/dataflow/options/DataflowStreamingPipelineOptions.java
+  s_23ed52b1f1743c::t_e2047dd720546a 37-42
+sdks/python/container/ml/py312/base_image_requirements.txt
+  s_23ed52b1f1743c::t_e2047dd720546a 28,40,42,44-45,48,50,60,70,89,91,101-102,110,113-114,156,158,164,175-176,180,192,196,208,212,224-225,227-229
+sdks/python/apache_beam/ml/inference/anthropic_inference.py
+  s_23ed52b1f1743c::t_e2047dd720546a 78,90-91,97-98,100-101,268-271,274-275
+sdks/python/apache_beam/coders/coders_property_based_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 30,46,89,91-92,139-140,142
+sdks/python/apache_beam/testing/test_utils.py
+  s_23ed52b1f1743c::t_e2047dd720546a 34,218,220-223,243-245,249-255,257-267
+sdks/python/apache_beam/ml/rag/chunking/langchain.py
+  s_23ed52b1f1743c::t_e2047dd720546a 18,29,31-34,45,49,59-60,65,67,70,86-88,123-126
+.github/workflows/tour_of_beam_backend_integration.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 70-71
+sdks/java/io/iceberg/src/test/java/org/apache/beam/sdk/io/iceberg/IcebergIOWriteTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 33-34,52,82,84,94,97,101,479-546
+sdks/go/examples/wasm/wasm_test.go
+  s_23ed52b1f1743c::t_e2047dd720546a 1-41
+sdks/python/apache_beam/ml/inference/tensorflow_inference_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 92-102,105-108
+sdks/python/apache_beam/utils/timestamp.py
+  s_23ed52b1f1743c::t_e2047dd720546a 541-545
+sdks/python/container/py314/base_image_requirements.txt
+  s_23ed52b1f1743c::t_e2047dd720546a 37,39,41-42,45,47,63,81,83,92-93,134,136,142,153-154,158,170,174,188
+sdks/python/scripts/run_lint.sh
+  s_23ed52b1f1743c::t_e2047dd720546a 82-86
+sdks/java/core/src/test/java/org/apache/beam/sdk/transforms/LogElementsTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 24-26,64-81,128
+sdks/python/test-suites/direct/common.gradle
+  s_23ed52b1f1743c::t_e2047dd720546a 223,244,271,298,305,325,353,369-375,380,408
+sdks/python/apache_beam/ml/inference/utils.py
+  s_23ed52b1f1743c::t_e2047dd720546a 29,32,37,41-44,75-86,88-99,101-114,116-118,121-124,126-142,145-168,170-222,231,233-237,240-244,246-250,254-270,275-278,288
+runners/flink/src/main/java/org/apache/beam/runners/flink/translation/wrappers/streaming/stableinput/KeyedBufferingElementsHandler.java
+  s_23ed52b1f1743c::t_e2047dd720546a 20-23,25,32,72-104
+.github/workflows/go_tests.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 37-40
+.github/trigger_files/beam_PostCommit_Python.json
+  s_23ed52b1f1743c::t_e2047dd720546a 3
+sdks/java/container/license_scripts/pull_licenses_java.py
+  s_23ed52b1f1743c::t_e2047dd720546a 40,68-71
+sdks/java/io/iceberg/src/test/java/org/apache/beam/sdk/io/iceberg/SchemaPlanTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 134,137-138,140-143,159-161
+sdks/java/core/src/test/java/org/apache/beam/sdk/util/BundleLifterTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 21,24-26,28-30,32-33,36-38,51-90,93,106,121,136,149-435
+sdks/java/io/google-cloud-platform/src/test/java/org/apache/beam/sdk/io/gcp/spanner/changestreams/it/SpannerChangeStreamsSchemaTransformIT.java
+  s_23ed52b1f1743c::t_e2047dd720546a 36,49,180-273,280-288,290
+  s_23ed52b1f1743c::t_b6a26c18815cae 289,291
+runners/google-cloud-dataflow-java/worker/src/main/java/org/apache/beam/runners/dataflow/worker/IntrinsicMapTaskExecutorFactory.java
+  s_23ed52b1f1743c::t_e2047dd720546a 35,68-70,148,150,253,287-298,300-313
+sdks/python/apache_beam/io/gcp/bigquery_tools_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 117-134
+sdks/python/apache_beam/runners/portability/expansion_service_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 376-382,405,427
+runners/flink/2.2/src/main/java/org/apache/beam/runners/flink/translation/wrappers/streaming/DoFnOperator.java
+  s_23ed52b1f1743c::t_e2047dd720546a 608-612
+.github/workflows/tour_of_beam_frontend_test.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 39-41
+.github/workflows/build_wheels.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 43-44
+.github/workflows/refresh_looker_metrics.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 30-32
+.github/workflows/gemini_code_review.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 33
+sdks/go/examples/wasm/Cargo.toml
+  s_23ed52b1f1743c::t_e2047dd720546a 37-38
+sdks/java/io/elasticsearch-tests/elasticsearch-tests-common/src/main/java/org/apache/beam/sdk/io/elasticsearch/ElasticsearchIOTestCommon.java
+  s_23ed52b1f1743c::t_e2047dd720546a 71-73,92,95-96,100-101,106-109,405,583,597,651,1467-1547
+  s_23ed52b1f1743c::t_4a840bc8a53e6f 1548
+sdks/java/io/google-cloud-platform/src/test/java/org/apache/beam/sdk/io/gcp/bigtable/BigtableTestUtils.java
+  s_23ed52b1f1743c::t_e2047dd720546a 172-178
+sdks/python/apache_beam/runners/dataflow/internal/names.py
+  s_23ed52b1f1743c::t_e2047dd720546a 38
+.github/workflows/publish_github_release_notes.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 31-32,48-49
+  s_23ed52b1f1743c::t_7166052e6cfb91 30
+runners/flink/2.0/src/test/java/org/apache/beam/runners/flink/translation/wrappers/streaming/stableinput/BufferingDoFnRunnerTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 25-26,32,34,39-40,42,159-225
+  s_23ed52b1f1743c::t_1e42dab69a6637 226-227
+sdks/java/io/iceberg/src/main/java/org/apache/beam/sdk/io/iceberg/WriteToPartitions.java
+  s_23ed52b1f1743c::t_e2047dd720546a 45
+buildSrc/src/main/groovy/org/apache/beam/gradle/BeamModulePlugin.groovy
+  s_23ed52b1f1743c::t_e2047dd720546a 624,635-637,652,654,781,788
+sdks/python/apache_beam/ml/inference/tensorflow_tests_requirements.txt
+  s_23ed52b1f1743c::t_e2047dd720546a 18-21
+.github/workflows/republish_released_docker_containers.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 38-40
+sdks/python/apache_beam/utils/timestamp_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 481-497
+runners/google-cloud-dataflow-java/worker/src/test/java/org/apache/beam/runners/dataflow/worker/testing/TestSplittableDoFns.java
+  s_23ed52b1f1743c::t_e2047dd720546a 1-108
+sdks/python/apache_beam/runners/dataflow/dataflow_metrics.py
+  s_23ed52b1f1743c::t_e2047dd720546a 85-90,93-94,98-99,103,197-198
+  s_23ed52b1f1743c::t_ec34cac72c4d28 84
+sdks/java/extensions/sql/src/main/java/org/apache/beam/sdk/extensions/sql/impl/rel/LiveResult.java
+  s_23ed52b1f1743c::t_e2047dd720546a 32,130
+.github/workflows/beam_Infrastructure_PolicyEnforcer.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 25-34,53-56,79,87-92,97,105-110
+sdks/python/apache_beam/examples/ml-orchestration/kfp/components/preprocessing/Dockerfile
+  s_23ed52b1f1743c::t_e2047dd720546a 17
+sdks/java/build-tools/src/main/resources/beam/checkstyle/suppressions.xml
+  s_23ed52b1f1743c::t_e2047dd720546a 26,30,46
+sdks/java/io/google-cloud-platform/src/test/java/org/apache/beam/sdk/io/gcp/bigtable/changestreams/it/BigtableChangeStreamIT.java
+  s_23ed52b1f1743c::t_e2047dd720546a 20-25,41-42,47-48,50-51,58-59,383-451,476-486
+  s_23ed52b1f1743c::t_baa8c9e5b0c202 487-488
+sdks/python/apache_beam/dataframe/frames_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 951-970,1160-1163,1514-1554,2136-2154,2675-2681
+  s_23ed52b1f1743c::t_003ade9624d993 2682
+sdks/python/apache_beam/io/gcp/bigquery_tools.py
+  s_23ed52b1f1743c::t_e2047dd720546a 1994
+runners/flink/src/main/java/org/apache/beam/runners/flink/translation/wrappers/streaming/stableinput/BufferingElementsHandler.java
+  s_23ed52b1f1743c::t_e2047dd720546a 20,33-37
+sdks/typescript/src/apache_beam/transforms/transform.ts
+  s_23ed52b1f1743c::t_e2047dd720546a 59
+sdks/go/pkg/beam/runners/prism/internal/jobservices/metrics.go
+  s_23ed52b1f1743c::t_e2047dd720546a 582,595-597,602-604,607,609-619,623,627-645,647,654-660,662,664-666
+sdks/python/apache_beam/transforms/managed.py
+  s_23ed52b1f1743c::t_e2047dd720546a 83,95,110
+sdks/python/apache_beam/ml/anomaly/aggregations.py
+  s_23ed52b1f1743c::t_e2047dd720546a 213-214,218,232-233
+.github/workflows/code_completion_plugin_tests.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 41-44
+sdks/go.mod
+  s_23ed52b1f1743c::t_e2047dd720546a 28-29,33-34,36-39,43,46,50,58,63,83,90-91,93,125-127,139,143,157,186,199,202-203
+sdks/java/io/google-cloud-platform/src/test/java/org/apache/beam/sdk/io/gcp/spanner/StructUtilsTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 38,58-59,64,67,79,82,102-103,108-109,351,374
+runners/google-cloud-dataflow-java/worker/src/main/java/org/apache/beam/runners/dataflow/worker/util/common/worker/ElementByteSizeCounter.java
+  s_23ed52b1f1743c::t_e2047dd720546a 1-111
+runners/flink/src/main/java/org/apache/beam/runners/flink/translation/wrappers/streaming/DoFnOperator.java
+  s_23ed52b1f1743c::t_e2047dd720546a 602-606
+sdks/java/io/iceberg/src/test/java/org/apache/beam/sdk/io/iceberg/RecordWriterManagerTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 352,355,367,375
+sdks/python/apache_beam/coders/coders_test_common.py
+  s_23ed52b1f1743c::t_e2047dd720546a 23,342-384
+  s_23ed52b1f1743c::t_2dd758a8133a95 385
+sdks/python/apache_beam/dataframe/frames.py
+  s_23ed52b1f1743c::t_e2047dd720546a 1487-1491,1649,1651,1660-1661,1665,1671,1677-1678,1680-1683,1867,1869-1871,1907,3098-3100,3108-3113,3145,4168-4181,4740-4764,4767,4769
+.github/workflows/local_env_tests.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 40-42,53,77
+sdks/java/io/iceberg/src/test/java/org/apache/beam/sdk/io/iceberg/CommitSchemaUnionTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 563-568,573-574,578
+.github/workflows/git_tag_released_version.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 33-34,37-38
+.github/workflows/beam_PreCommit_Java_Kafka_Streams_Runner.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 74-75
+runners/google-cloud-dataflow-java/worker/src/main/java/org/apache/beam/runners/dataflow/worker/util/common/worker/ParDoOperation.java
+  s_23ed52b1f1743c::t_e2047dd720546a 21-22,24,30-32,35-42,45-46,101-112
+website/www/site/content/en/documentation/dsls/sql/extensions/create-external-table.md
+  s_23ed52b1f1743c::t_e2047dd720546a 542-548,554-560,568,578-584,586-592,601-606,613-618
+sdks/java/io/google-cloud-platform/src/test/java/org/apache/beam/sdk/io/gcp/healthcare/DicomIOReadIT.java
+  s_23ed52b1f1743c::t_e2047dd720546a 24,45,55-60
+.github/workflows/dask_runner_tests.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 36-38
+sdks/python/apache_beam/examples/inference/sklearn_examples_requirements.txt
+  s_23ed52b1f1743c::t_e2047dd720546a 19
+sdks/python/apache_beam/io/localfilesystem_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 24,35-36,234-262,309-411
+  s_23ed52b1f1743c::t_15e0879d9dce91 412
+runners/google-cloud-dataflow-java/worker/src/test/java/org/apache/beam/runners/dataflow/worker/util/common/worker/ElementByteSizeCounterTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 1-157
+runners/google-cloud-dataflow-java/worker/src/test/java/org/apache/beam/runners/dataflow/worker/windmill/work/processing/ComputationWorkExecutorFactoryTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 1-468
+sdks/go/pkg/beam/core/runtime/xlangx/expansionx/download.go
+  s_23ed52b1f1743c::t_e2047dd720546a 143-146,148-152
+sdks/python/apache_beam/io/gcp/experimental/spannerio_write_perf_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 62
+sdks/java/io/iceberg/src/test/java/org/apache/beam/sdk/io/iceberg/catalog/IcebergCatalogBaseIT.java
+  s_23ed52b1f1743c::t_e2047dd720546a 239
+build.gradle.kts
+  s_23ed52b1f1743c::t_e2047dd720546a 813-814
+sdks/python/apache_beam/coders/coder_impl.py
+  s_23ed52b1f1743c::t_e2047dd720546a 35,357-359,555-570,665-685
+CHANGES.md
+  s_23ed52b1f1743c::t_e2047dd720546a 97,114,116-117,135,158-162,164,174,180,184-191,196-197,200-201
+sdks/java/io/google-cloud-platform/src/main/java/org/apache/beam/sdk/io/gcp/spanner/MutationUtils.java
+  s_23ed52b1f1743c::t_e2047dd720546a 35,416-419,421,429,447-448,469-474
+.github/workflows/cut_release_branch.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 45,50-51,95-96
+sdks/java/io/iceberg/src/main/java/org/apache/beam/sdk/io/iceberg/BeamRowWrapper.java
+  s_23ed52b1f1743c::t_e2047dd720546a 38,162-163
+sdks/python/setup.py
+  s_23ed52b1f1743c::t_e2047dd720546a 74-83,193,493-494,694-695
+sdks/python/apache_beam/utils/windowed_value.py
+  s_23ed52b1f1743c::t_e2047dd720546a 43-45,448-449,453-455,457-459,464-467
+sdks/python/apache_beam/yaml/yaml_testing_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 398-423
+sdks/java/io/google-cloud-platform/src/main/java/org/apache/beam/sdk/io/gcp/bigtable/changestreams/BigtableChangeStreamReadSchemaTransformProvider.java
+  s_23ed52b1f1743c::t_e2047dd720546a 1-597
+sdks/python/apache_beam/ml/inference/onnx_inference.py
+  s_23ed52b1f1743c::t_e2047dd720546a 146-148,170-171
+sdks/python/apache_beam/runners/portability/expansion_service_main.py
+  s_23ed52b1f1743c::t_e2047dd720546a 85
+.github/workflows/run_rc_validation_go_wordcount.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 65-68,70,77,110-111,113-116,118,141-142,144-147
+sdks/python/apache_beam/dataframe/transforms_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 181-189
+sdks/java/io/iceberg/src/test/java/org/apache/beam/sdk/io/iceberg/SchemaDeltaTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 488-511
+  s_23ed52b1f1743c::t_91ef81a38a3cc1 487
+runners/google-cloud-dataflow-java/src/test/java/org/apache/beam/runners/dataflow/DataflowPipelineTranslatorTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 72,130-131,378-547
+  s_23ed52b1f1743c::t_84135c3592dc9e 548
+sdks/python/apache_beam/io/gcp/experimental/spannerio_read_perf_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 62
+sdks/java/io/iceberg/src/main/java/org/apache/beam/sdk/io/iceberg/WritePartitionedRowsToFiles.java
+  s_23ed52b1f1743c::t_e2047dd720546a 21,28-29,34-35,72,104-105,111-112,116-125,127,131-137
+sdks/java/io/google-cloud-platform/src/main/java/org/apache/beam/sdk/io/gcp/spanner/MutationSizeEstimator.java
+  s_23ed52b1f1743c::t_e2047dd720546a 29,92-93,121-122,183-184
+.github/workflows/finalize_release.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 38
+.github/workflows/beam_Prober_CommunityMetrics.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 20-22
+.github/workflows/playground_frontend_test.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 37-39
+sdks/python/container/py313/base_image_requirements.txt
+  s_23ed52b1f1743c::t_e2047dd720546a 37,39,41-42,45,47,63,81,83,92-93,134,136,142,153-154,158,170,174,188
+scripts/beam-sql.sh
+  s_23ed52b1f1743c::t_e2047dd720546a 90-99,107,121
+sdks/java/io/elasticsearch-tests/elasticsearch-tests-common/build.gradle
+  s_23ed52b1f1743c::t_e2047dd720546a 40
+sdks/java/io/google-cloud-platform/src/main/java/org/apache/beam/sdk/io/gcp/bigquery/StorageApiWriteUnshardedRecords.java
+  s_23ed52b1f1743c::t_e2047dd720546a 25,1327-1337,1343-1344
+sdks/python/apache_beam/examples/inference/pytorch_image_object_detection.py
+  s_23ed52b1f1743c::t_e2047dd720546a 272-276,506
+sdks/python/apache_beam/ml/rag/ingestion/spanner_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 1-110
+sdks/java/io/google-cloud-platform/src/test/java/org/apache/beam/sdk/io/gcp/spanner/MutationKeyEncoderTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 33,312-355
+  s_23ed52b1f1743c::t_6475b517843cc1 356-359
+sdks/go/examples/wasm/greet.rs
+  s_23ed52b1f1743c::t_e2047dd720546a 76-77,117
+sdks/java/extensions/sql/build.gradle
+  s_23ed52b1f1743c::t_e2047dd720546a 84-85
+sdks/python/apache_beam/runners/portability/portable_runner.py
+  s_23ed52b1f1743c::t_e2047dd720546a 220,226-229,231
+sdks/python/apache_beam/transforms/ptransform_test.py
+  s_23ed52b1f1743c::t_e2047dd720546a 23,948-955
+  s_23ed52b1f1743c::t_5cdd570a27eda4 956
+scripts/ci/pr-bot/updateReviewers.ts
+  s_23ed52b1f1743c::t_e2047dd720546a 259-268
+runners/google-cloud-dataflow-java/worker/src/main/java/org/apache/beam/runners/dataflow/worker/windmill/state/WindmillMultimap.java
+  s_23ed52b1f1743c::t_e2047dd720546a 54-57,69-71,149,153,159-164,174,192-195,200,206,211,221,227,237,241-246,258,266,278,331-334,353-366,384-387,408-409,412,429,444,479,488-494,588-592,654-661
+sdks/java/io/google-cloud-platform/src/test/java/org/apache/beam/sdk/io/gcp/bigtable/changestreams/BigtableChangeStreamReadSchemaTransformProviderTest.java
+  s_23ed52b1f1743c::t_e2047dd720546a 1-439
+sdks/go/pkg/beam/runners/prism/internal/jobservices/metrics_test.go
+  s_23ed52b1f1743c::t_e2047dd720546a 22,195-444
+.github/workflows/build_release_candidate.yml
+  s_23ed52b1f1743c::t_e2047dd720546a 58-60,183-185
+sdks/python/apache_beam/ml/inference/torch_tests_requirements.txt
+  s_23ed52b1f1743c::t_e2047dd720546a 18-20,24
+playground/backend/go.sum
+  s_23ed52b1f1743c::t_781a5de2cfec26 752-753
+scripts/ci/pr-bot/package-lock.json
+  s_23ed52b1f1743c::t_c4fd29c627ddee 12-13,33-36,38-44,48-51,53-54,62-68,70-75,79-82,84-93,97-100,102-106,110-113,115-120,124-127,130-133,135-138,141,144-156,160-163,165-168,171-186,190-193,195-203,207-210,212-356,359-361,364-368,370,373-384,386-389,391,426-429,466-478,500-501,527-529,533,535,601-606,618-620,624-625,628,724-725,731-733,822,841-849,858-861,873-874,887-889,891-897,901-903,905-906,914-919,921-923,926-928,930-936,940-942,944-945,949-951,953-955,959-961,964-966,968-983,987-989,991-1006,1010-1012,1014-1019,1023-1025,1027,1031-1033,1035-1144,1148-1150,1152,1182-1184,1210-1214,1242-1244,1247,1249,1278-1282,1290-1292,1295-1296,1316,1320,1355,1361-1363,1420-1424,1432-1434,1445
+sdks/go.sum
+  s_23ed52b1f1743c::t_efc1de82eca8e2 37-38,47-50,57-58,67-68,93-94,102-103,166-171,177-178,182-183,207-208,211-212,219-220,253-254,256-257,270-271,403-404,612-613,717-718,734-735,864-869,872-873,932-933,1038-1039,1169-1170,1320-1321,1417-1420
+sdks/typescript/package-lock.json
+  s_23ed52b1f1743c::t_5a66f77645926f 26,494-500,3396-3405,3407-3409,3413-3416,3442-3444,3446,3448-3449,3452,4496-4503,4505,4752,4855,5028-5033,6405,6433,6539,7116,7128-7133,7135-7137,7140,7151,7158-7160,7163-7164,7687,7867-7869
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "a2a9995f2d0704cee649e7e7ee35bd9835db13be",
+  "prompts": {},
+  "sessions": {
+    "s_23ed52b1f1743c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "61ada910-d8bd-4e28-a742-121e42f83a0e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Manan Mangal <mananmangal@gmail.com>"
+    }
+  }
+}
